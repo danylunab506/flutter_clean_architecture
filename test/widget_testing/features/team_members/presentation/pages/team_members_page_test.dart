@@ -3,11 +3,11 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:mocktail/mocktail.dart';
 
-import 'package:flutter_bloc_team_members/core/widgets/loading_widget.dart';
-import 'package:flutter_bloc_team_members/features/team_members/presentation/bloc/team_members_state.dart';
-import 'package:flutter_bloc_team_members/features/team_members/presentation/pages/team_members_page.dart';
-import 'package:flutter_bloc_team_members/features/team_members/presentation/widgets/empty_members_widget.dart';
-import 'package:flutter_bloc_team_members/features/team_members/presentation/widgets/team_member_item.dart';
+import 'package:flutter_clean_architecture/core/widgets/loading_widget.dart';
+import 'package:flutter_clean_architecture/features/team_members/presentation/bloc/team_members_state.dart';
+import 'package:flutter_clean_architecture/features/team_members/presentation/pages/team_members_page.dart';
+import 'package:flutter_clean_architecture/features/team_members/presentation/widgets/empty_members_widget.dart';
+import 'package:flutter_clean_architecture/features/team_members/presentation/widgets/team_member_item.dart';
 
 import '../../../../helpers/mock_bloc.dart';
 import '../../../../helpers/pump_app.dart';

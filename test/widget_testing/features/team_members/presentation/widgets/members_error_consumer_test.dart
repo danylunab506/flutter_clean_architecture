@@ -3,8 +3,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:mocktail/mocktail.dart';
 
-import 'package:flutter_bloc_team_members/features/team_members/presentation/bloc/team_members_state.dart';
-import 'package:flutter_bloc_team_members/features/team_members/presentation/widgets/members_error_consumer.dart';
+import 'package:flutter_clean_architecture/features/team_members/presentation/bloc/team_members_state.dart';
+import 'package:flutter_clean_architecture/features/team_members/presentation/widgets/members_error_consumer.dart';
 
 import '../../../../helpers/mock_bloc.dart';
 import '../../../../helpers/pump_app.dart';

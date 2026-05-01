@@ -13,8 +13,8 @@ class TeamMemberScheme extends TeamMember {
   factory TeamMemberScheme.fromJson(Map<String, dynamic> json) {
     return TeamMemberScheme(
       id: json['id'] as String,
-      firstName: json['first_name'] as String,
-      lastName: json['last_name'] as String,
+      firstName: json['firstName'] as String,
+      lastName: json['lastName'] as String,
       title: json['title'] as String,
       avatar: json['avatar'] as String,
       bio: json['bio'] as String,

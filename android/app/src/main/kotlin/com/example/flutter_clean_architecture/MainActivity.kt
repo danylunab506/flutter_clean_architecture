@@ -1,4 +1,4 @@
-package com.example.flutter_bloc_team_members
+package com.example.flutter_clean_architecture
 
 import io.flutter.embedding.android.FlutterActivity
 

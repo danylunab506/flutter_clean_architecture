@@ -1,5 +1,5 @@
-name: flutter_bloc_team_members
-description: "A Flutter project to manage team members."
+name: flutter_clean_architecture
+description: "A simple Flutter BLoC Clean Architecture project."
 
 publish_to: "none" # Remove this line if you wish to publish to pub.dev
 

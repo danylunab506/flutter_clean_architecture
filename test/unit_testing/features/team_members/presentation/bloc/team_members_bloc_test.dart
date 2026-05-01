@@ -2,12 +2,12 @@ import 'package:bloc_test/bloc_test.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:mocktail/mocktail.dart';
 
-import 'package:flutter_bloc_team_members/features/team_members/domain/entities/team_member.dart';
-import 'package:flutter_bloc_team_members/features/team_members/domain/usecases/get_team_members.dart';
-import 'package:flutter_bloc_team_members/features/team_members/domain/usecases/remove_team_member.dart';
-import 'package:flutter_bloc_team_members/features/team_members/presentation/bloc/team_members_bloc.dart';
-import 'package:flutter_bloc_team_members/features/team_members/presentation/bloc/team_members_event.dart';
-import 'package:flutter_bloc_team_members/features/team_members/presentation/bloc/team_members_state.dart';
+import 'package:flutter_clean_architecture/features/team_members/domain/entities/team_member.dart';
+import 'package:flutter_clean_architecture/features/team_members/domain/usecases/get_team_members.dart';
+import 'package:flutter_clean_architecture/features/team_members/domain/usecases/remove_team_member.dart';
+import 'package:flutter_clean_architecture/features/team_members/presentation/bloc/team_members_bloc.dart';
+import 'package:flutter_clean_architecture/features/team_members/presentation/bloc/team_members_event.dart';
+import 'package:flutter_clean_architecture/features/team_members/presentation/bloc/team_members_state.dart';
 
 class MockGetTeamMembers extends Mock implements GetTeamMembers {}
 

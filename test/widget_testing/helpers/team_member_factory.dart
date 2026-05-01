@@ -1,4 +1,4 @@
-import 'package:flutter_bloc_team_members/features/team_members/domain/entities/team_member.dart';
+import 'package:flutter_clean_architecture/features/team_members/domain/entities/team_member.dart';
 
 const tMember = TeamMember(
   id: '1',

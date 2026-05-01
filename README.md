@@ -1,6 +1,6 @@
-# Flutter BLoC Team Members
+# Simple Flutter BLoC Clean Architecture
 
-A Flutter application that displays a list of team members loaded from a local JSON asset. Users can remove members from the list with a confirmation dialog. The app demonstrates a clean, scalable architecture using the BLoC pattern.
+A simple Flutter application that demonstrates a clean, scalable architecture using the BLoC pattern. As an example use case, it displays a list of team members loaded from a local JSON asset and lets the user remove members from the list with a confirmation dialog.
 
 ## Screenshots
 
@@ -114,8 +114,8 @@ Each widget file opens with a short comment block explaining what its BLoC widge
 ### Clone the repository
 
 ```bash
-git clone https://github.com/danylunab506/flutter_bloc_team_members.git
-cd flutter_bloc_team_members
+git clone git@github.com:danylunab506/flutter_clean_architecture.git
+cd flutter_clean_architecture
 ```
 
 ### Make scripts executable

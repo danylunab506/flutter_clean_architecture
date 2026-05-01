@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
 
-import 'package:flutter_bloc_team_members/features/team_members/presentation/widgets/empty_members_widget.dart';
+import 'package:flutter_clean_architecture/features/team_members/presentation/widgets/empty_members_widget.dart';
 
 import '../../../../helpers/pump_app.dart';
 

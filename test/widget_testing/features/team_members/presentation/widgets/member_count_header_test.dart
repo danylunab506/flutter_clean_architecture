@@ -2,9 +2,9 @@ import 'package:bloc_test/bloc_test.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:mocktail/mocktail.dart';
 
-import 'package:flutter_bloc_team_members/features/team_members/domain/entities/team_member.dart';
-import 'package:flutter_bloc_team_members/features/team_members/presentation/bloc/team_members_state.dart';
-import 'package:flutter_bloc_team_members/features/team_members/presentation/widgets/member_count_header.dart';
+import 'package:flutter_clean_architecture/features/team_members/domain/entities/team_member.dart';
+import 'package:flutter_clean_architecture/features/team_members/presentation/bloc/team_members_state.dart';
+import 'package:flutter_clean_architecture/features/team_members/presentation/widgets/member_count_header.dart';
 
 import '../../../../helpers/mock_bloc.dart';
 import '../../../../helpers/pump_app.dart';

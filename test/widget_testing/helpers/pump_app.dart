@@ -3,8 +3,8 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:go_router/go_router.dart';
 
-import 'package:flutter_bloc_team_members/core/theme/app_theme.dart';
-import 'package:flutter_bloc_team_members/features/team_members/presentation/bloc/team_members_bloc.dart';
+import 'package:flutter_clean_architecture/core/theme/app_theme.dart';
+import 'package:flutter_clean_architecture/features/team_members/presentation/bloc/team_members_bloc.dart';
 
 /// Pump a widget inside MaterialApp with theme and optional BlocProvider.
 extension PumpApp on WidgetTester {

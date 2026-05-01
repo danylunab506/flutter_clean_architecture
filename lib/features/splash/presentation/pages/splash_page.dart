@@ -2,8 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import 'package:lottie/lottie.dart';
 
-import 'package:flutter_bloc_team_members/core/theme/app_theme.dart';
-import 'package:flutter_bloc_team_members/router/routes.dart';
+import 'package:flutter_clean_architecture/core/theme/app_theme.dart';
+import 'package:flutter_clean_architecture/router/routes.dart';
 
 class SplashPage extends StatefulWidget {
   const SplashPage({super.key});

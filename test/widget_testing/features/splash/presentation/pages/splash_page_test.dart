@@ -2,8 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:go_router/go_router.dart';
 
-import 'package:flutter_bloc_team_members/features/splash/presentation/pages/splash_page.dart';
-import 'package:flutter_bloc_team_members/router/routes.dart';
+import 'package:flutter_clean_architecture/features/splash/presentation/pages/splash_page.dart';
+import 'package:flutter_clean_architecture/router/routes.dart';
 
 import '../../../../helpers/pump_app.dart';
 
