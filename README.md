@@ -184,9 +184,33 @@ Covered widgets and pages: `SplashPage`, `TeamMembersPage`, `EmptyMembersWidget`
 
 Extra reference material lives under [`docs/`](docs/):
 
+### Project references
+
 | File | What's inside |
 |---|---|
 | [`docs/bloc_widgets.md`](docs/bloc_widgets.md) | Quick reference for the four BLoC widgets used in the project (`BlocBuilder`, `BlocSelector`, `BlocListener`, `BlocConsumer`) with code examples and when-to-use guidance |
 | [`docs/local_storage_di.md`](docs/local_storage_di.md) | Worked example of how to add a local-storage feature (SharedPreferences + FlutterSecureStorage) on top of the modular DI setup |
-| [`docs/interview_questions.md`](docs/interview_questions.md) | Project-specific Q&A covering architecture, BLoC choices, testing and design decisions |
-| [`docs/interview_questions_advanced.md`](docs/interview_questions_advanced.md) | Deeper Q&A on performance/DevTools, Clean Architecture, DI, mixins, push notifications, WebSockets and Freezed |
+
+### Interview prep
+
+These docs are meant for anyone using this project to study for Flutter interviews. Each file groups questions by **difficulty** (Basic → Intermediate → Advanced) so you can drill the level that matches the role you're targeting.
+
+| File | Scope | What's inside |
+|---|---|---|
+| [`docs/interview_questions.md`](docs/interview_questions.md) | Project-specific | Q&A on the architecture decisions of *this* repo (Clean Architecture choices, BLoC widget picks, why a `_cache`, testing strategy) |
+| [`docs/interview_questions_advanced.md`](docs/interview_questions_advanced.md) | Project-specific | Deeper project-context Q&A on performance/DevTools, DI, mixins, push notifications, WebSockets and Freezed |
+| [`docs/interview_questions/`](docs/interview_questions/) | Topic-based | Topic-grouped Q&A for general Flutter interviews — see the index in that folder's [`README.md`](docs/interview_questions/README.md) |
+
+The topic-based folder covers:
+
+| Topic | File |
+|---|---|
+| SOLID principles | [`solid.md`](docs/interview_questions/solid.md) |
+| Design patterns (Facade, Decorator, Adapter, Singleton, Observer, State) | [`design_patterns.md`](docs/interview_questions/design_patterns.md) |
+| Widget lifecycle, ephemeral vs app state, `sync*`/`async*` | [`flutter_fundamentals.md`](docs/interview_questions/flutter_fundamentals.md) |
+| BLoC widgets and `get_it` registration types | [`bloc_and_di.md`](docs/interview_questions/bloc_and_di.md) |
+| `dio`, Retrofit, Mockoon, Golden tests, offline queue | [`networking_and_testing.md`](docs/interview_questions/networking_and_testing.md) |
+| Secure storage, SSL pinning, JWT, obfuscation, root detection | [`security.md`](docs/interview_questions/security.md) |
+| Isolates, `compute()`, Zones | [`concurrency.md`](docs/interview_questions/concurrency.md) |
+| Jank, `RepaintBoundary`, `ListView.builder`, image cache, DevTools | [`performance.md`](docs/interview_questions/performance.md) |
+| AI integration: chatbots, image recognition, recommendations | [`ai_integration.md`](docs/interview_questions/ai_integration.md) |
